@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Counter/Counter.vcxproj" Id="59cd0094-5205-4943-a1ee-77d1318438d2" />
+</Solution>
